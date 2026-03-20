@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-04T10:09:37 IST" name="Suite" finished-at="2026-03-04T10:09:48 IST" duration-ms="11637">
+    <groups>
+    </groups>
+    <test started-at="2026-03-04T10:09:37 IST" name="Test" finished-at="2026-03-04T10:09:48 IST" duration-ms="11637">
+      <class name="tests.Searchtest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.Searchtest@2fb0623e]" started-at="2026-03-04T10:09:42 IST" name="setup" finished-at="2026-03-04T10:09:44 IST" duration-ms="1634" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyGoogleSearch()[pri:0, instance:tests.Searchtest@2fb0623e]" started-at="2026-03-04T10:09:44 IST" name="verifyGoogleSearch" finished-at="2026-03-04T10:09:48 IST" duration-ms="4228" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyGoogleSearch -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.Searchtest@2fb0623e]" started-at="2026-03-04T10:09:48 IST" name="tearDown" finished-at="2026-03-04T10:09:48 IST" duration-ms="266" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.Searchtest -->
+      <class name="tests.Logintest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.Logintest@5c86a017]" started-at="2026-03-04T10:09:37 IST" name="setup" finished-at="2026-03-04T10:09:40 IST" duration-ms="3756" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyTitle()[pri:0, instance:tests.Logintest@5c86a017]" started-at="2026-03-04T10:09:41 IST" name="verifyTitle" finished-at="2026-03-04T10:09:42 IST" duration-ms="1142" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyTitle -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.Logintest@5c86a017]" started-at="2026-03-04T10:09:42 IST" name="tearDown" finished-at="2026-03-04T10:09:42 IST" duration-ms="300" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.Logintest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
